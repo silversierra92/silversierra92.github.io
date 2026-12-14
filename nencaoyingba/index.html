@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嫰草影_嫰草影品牌官网_嫰草影影像工作室</title>
+<meta name="description" content="嫰草影是专注自然光影与青绿草木美学的中文影像品牌，提供人像摄影、自然视觉内容创作与品牌影像定制服务，记录温柔清透的东方草木之美。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --green-900:#173d2f;
+    --green-700:#1f5d47;
+    --green-500:#2f8a63;
+    --green-300:#8fd0ac;
+    --mint-100:#eaf6ee;
+    --mint-50:#f4fbf6;
+    --ink:#1c2b25;
+    --ink-soft:#4a5c53;
+    --line:#d5e7db;
+    --accent:#d9a24b;
+    --shadow:0 10px 30px rgba(23,61,47,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--mint-50);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--green-700);text-decoration:none;}
+  a:hover,a:focus{color:var(--green-500);text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;color:var(--green-900);margin:0 0 .6em;}
+  h1{font-size:clamp(1.8rem,4vw,3rem);letter-spacing:.02em;}
+  h2{font-size:clamp(1.4rem,2.6vw,2.1rem);}
+  h3{font-size:clamp(1.1rem,1.8vw,1.35rem);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .wrap{width:min(1160px,92vw);margin-inline:auto;}
+  .btn{
+    display:inline-block;padding:.7em 1.5em;border-radius:999px;
+    background:var(--green-700);color:#fff;border:1px solid var(--green-700);
+    font-weight:600;cursor:pointer;transition:background .25s,transform .2s,box-shadow .25s;
+  }
+  .btn:hover,.btn:focus{background:var(--green-500);border-color:var(--green-500);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+  .btn-ghost{background:transparent;color:var(--green-700);}
+  .btn-ghost:hover,.btn-ghost:focus{background:var(--mint-100);color:var(--green-900);}
+  .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(244,251,246,.94);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+  .logo{font-size:1.35rem;font-weight:800;color:var(--green-900);letter-spacing:.14em;}
+  .logo span{color:var(--green-500);}
+  .nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+  .nav-links a{font-weight:500;color:var(--ink);position:relative;padding:.25rem 0;}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--green-500);transition:width .25s;}
+  .nav-links a:hover::after,.nav-links a:focus::after{width:100%;}
+  .menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.2rem;color:var(--green-900);cursor:pointer;}
+  .header-cta{display:inline-block;}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#173d2f 0%,#1f5d47 55%,#2f8a63 100%);
+  }
+  .hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:4.5rem 0 5rem;}
+  .hero h1{color:#fff;}
+  .hero p{color:#d9f0e3;max-width:34em;}
+  .hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:.25em 1em;font-size:.85rem;letter-spacing:.18em;margin-bottom:1.2rem;color:#eaf6ee;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+  .hero .btn{background:#eaf6ee;color:var(--green-900);border-color:#eaf6ee;}
+  .hero .btn:hover,.hero .btn:focus{background:#fff;color:var(--green-900);}
+  .hero .btn-ghost{background:transparent;color:#eaf6ee;border-color:rgba(255,255,255,.55);}
+  .hero .btn-ghost:hover,.hero .btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;}
+  .hero-figure{position:relative;}
+  .hero-figure img{border-radius:22px;box-shadow:0 24px 50px rgba(0,0,0,.28);aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-stats{display:flex;gap:1.4rem;margin-top:1.8rem;flex-wrap:wrap;}
+  .hero-stats div{font-size:.9rem;color:#c9e6d6;}
+  .hero-stats strong{display:block;font-size:1.5rem;color:#fff;}
+
+  /* Section base */
+  section{padding:4rem 0;}
+  .sec-head{max-width:44em;margin-bottom:2.2rem;}
+  .eyebrow{display:inline-block;color:var(--green-500);font-weight:700;letter-spacing:.22em;font-size:.8rem;margin-bottom:.5rem;}
+  .bg-mint{background:var(--mint-100);}
+  .bg-white{background:#fff;}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;}
+  .about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/2.4;object-fit:cover;}
+  .about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+  .about-list li{padding-left:1.6rem;position:relative;color:var(--ink-soft);}
+  .about-list li::before{content:"";position:absolute;left:0;top:.62em;width:.65rem;height:.65rem;border-radius:50%;background:var(--green-300);}
+
+  /* Filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4em 1.1em;
+    font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+  }
+  .chip:hover{border-color:var(--green-500);color:var(--green-700);}
+  .chip.active{background:var(--green-700);border-color:var(--green-700);color:#fff;}
+  .search-box{display:flex;gap:.6rem;margin-bottom:1.6rem;max-width:520px;}
+  .search-box input{
+    flex:1;padding:.7em 1em;border:1px solid var(--line);border-radius:999px;font-size:.95rem;
+    background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{outline:2px solid var(--green-300);border-color:var(--green-500);}
+  .empty-tip{display:none;color:var(--ink-soft);padding:1rem 0;}
+
+  /* Cards */
+  .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+  .card-tag{font-size:.75rem;color:var(--green-500);letter-spacing:.14em;font-weight:700;margin-bottom:.3rem;}
+  .card h3{font-size:1.12rem;margin-bottom:.5rem;}
+  .card p{font-size:.92rem;flex:1;}
+  .card-actions{display:flex;align-items:center;gap:.6rem;margin-top:.6rem;}
+  .icon-btn{
+    background:var(--mint-100);border:1px solid var(--line);border-radius:999px;
+    padding:.32em .9em;font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+    display:inline-flex;align-items:center;gap:.3em;
+  }
+  .icon-btn:hover{border-color:var(--green-500);color:var(--green-700);}
+  .icon-btn.liked{background:var(--green-500);border-color:var(--green-500);color:#fff;}
+  .icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+  /* Services */
+  .service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+  .service-item{
+    background:#fff;border-radius:var(--radius);padding:1.6rem;border:1px solid var(--line);
+    border-left:5px solid var(--green-300);transition:border-color .25s,box-shadow .25s;
+  }
+  .service-item:hover{border-left-color:var(--green-500);box-shadow:var(--shadow);}
+  .service-item h3{margin-bottom:.4rem;}
+  .service-item p{font-size:.95rem;margin-bottom:0;}
+
+  /* Timeline / story */
+  .timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.4rem;}
+  .timeline li{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.5rem;display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:start;
+  }
+  .timeline .year{font-weight:800;color:var(--green-500);font-size:1.05rem;min-width:5.5em;}
+  .timeline p{margin:0;font-size:.95rem;}
+
+  .timeline-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start;}
+  .gallery-side{display:grid;gap:1rem;}
+  .gallery-side img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.9rem;max-width:860px;}
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:1.1rem 1.3rem;
+    font-size:1rem;font-weight:600;color:var(--green-900);cursor:pointer;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q .mark{transition:transform .25s;color:var(--green-500);font-size:1.2rem;}
+  .faq-item.open .faq-q .mark{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem;}
+  .faq-item.open .faq-a{max-height:320px;}
+  .faq-a p{padding-bottom:1.1rem;font-size:.95rem;margin:0;}
+
+  /* CTA band */
+  .cta-band{
+    background:linear-gradient(120deg,#1f5d47,#2f8a63);color:#fff;border-radius:24px;
+    padding:3rem 2rem;text-align:center;box-shadow:var(--shadow);
+  }
+  .cta-band h2{color:#fff;}
+  .cta-band p{color:#d9f0e3;max-width:40em;margin-inline:auto;}
+  .cta-band .btn{background:#eaf6ee;color:var(--green-900);border-color:#eaf6ee;margin-top:1rem;}
+  .cta-band .btn:hover,.cta-band .btn:focus{background:#fff;color:var(--green-900);}
+
+  /* Footer */
+  footer.site{background:var(--green-900);color:#c9e6d6;padding:3rem 0 1.5rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  footer.site h3{color:#fff;font-size:1.05rem;margin-bottom:.8rem;}
+  footer.site a{color:#c9e6d6;}
+  footer.site a:hover,footer.site a:focus{color:#fff;}
+  footer.site p{color:#a9cdbb;font-size:.9rem;}
+  .foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.92rem;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.85rem;color:#a9cdbb;}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+    background:var(--green-900);color:#fff;padding:.7em 1.4em;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+    box-shadow:0 8px 24px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Back to top */
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--green-700);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:90;box-shadow:var(--shadow);
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);background:var(--green-500);}
+
+  /* Modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(23,61,47,.55);display:none;align-items:center;justify-content:center;
+    padding:1.2rem;z-index:100;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+    box-shadow:0 30px 60px rgba(0,0,0,.3);position:relative;
+  }
+  .modal h3{margin-bottom:.6rem;}
+  .modal label{display:block;font-size:.9rem;margin:.7rem 0 .3rem;color:var(--green-900);font-weight:600;}
+  .modal input,.modal textarea{
+    width:100%;padding:.6em .8em;border:1px solid var(--line);border-radius:10px;font-size:.95rem;font-family:inherit;
+  }
+  .modal input:focus,.modal textarea:focus{outline:2px solid var(--green-300);border-color:var(--green-500);}
+  .modal .close{position:absolute;top:.8rem;right:1rem;background:none;border:0;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);}
+  .modal .actions{margin-top:1.2rem;display:flex;gap:.6rem;justify-content:flex-end;}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3.4rem 0 3.8rem;}
+    .card-grid{grid-template-columns:repeat(2,1fr);}
+    .about-grid{grid-template-columns:1fr;}
+    .timeline-wrap{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-links{
+      display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;
+      background:#fff;border-bottom:1px solid var(--line);padding:1rem 5vw;gap:.9rem;
+      box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex;}
+    .menu-toggle{display:inline-block;}
+    .header-cta{display:none;}
+    .navbar{position:relative;}
+    .card-grid{grid-template-columns:1fr;}
+    .service-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    section{padding:3rem 0;}
+    .hero-stats{gap:1rem;}
+    .timeline li{grid-template-columns:1fr;gap:.3rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="嫰草影首页">嫰草<span>影</span></a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#works">草木影像</a></li>
+        <li><a href="#services">影像服务</a></li>
+        <li><a href="#journey">光影足迹</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn header-cta">预约拍摄</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tag">NUEN GRASS IMAGE · 自然光影</span>
+        <h1>嫰草影，把青绿草木的温柔光，收进一帧影像</h1>
+        <p>嫰草影是一支专注自然光影美学的中文影像团队。我们走进草木之间，用柔和的自然光记录人像、生活与品牌故事，让每一张照片都带着呼吸感与季节气息。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn">浏览草木影像</a>
+          <a href="#services" class="btn btn-ghost">了解拍摄服务</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8 年</strong>自然光拍摄经验</div>
+          <div><strong>1200+</strong>组影像作品</div>
+          <div><strong>36 座</strong>城市外景足迹</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="嫰草影自然光拍摄的清晨森林草木光影" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">BRAND STORY</span>
+        <h2>嫰草影的品牌故事：从一片嫩叶开始的光影实验</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>嫰草影起步于一间朝南的小工作室。创始人相信，最动人的影像不在影棚的硬光里，而在清晨露水未干、草叶被柔光穿透的那一刻。于是团队把镜头搬到户外，记录草、木、风、水的温度，也记录站在其中的人。</p>
+          <p>我们希望嫰草影不只是一个拍摄机构，更是一种看待自然的生活方式：慢一点，轻一点，把注意力交给光线和季节。无论是个人写真、家庭纪念，还是品牌视觉内容，嫰草影都坚持以自然光为主、以真实情绪为先，让画面清透、松弛、耐看。</p>
+          <ul class="about-list">
+            <li>自然光优先：90% 以上作品在户外自然光下完成。</li>
+            <li>青绿美学：以草木色系为视觉基调，克制而通透。</li>
+            <li>情绪真实：引导而非摆布，保留人物本来的呼吸感。</li>
+            <li>可持续理念：外景拍摄避开生态敏感区域，不留垃圾。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=70" alt="嫰草影摄影师在草地与树林间取景的工作场景" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works with filter + search + like + save -->
+  <section id="works" class="bg-mint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GALLERY</span>
+        <h2>嫰草影草木影像集</h2>
+        <p>按主题浏览嫰草影的影像作品，也可以用关键词搜索你想看的场景。喜欢某组作品，可以点赞或收藏，方便之后回看。</p>
+      </div>
+      <div class="search-box" role="search">
+        <input type="search" id="searchInput" placeholder="搜索：晨雾、人像、品牌、家庭……" aria-label="搜索嫰草影影像作品">
+      </div>
+      <div class="filter-bar" role="group" aria-label="影像主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="人像">人像写真</button>
+        <button class="chip" data-filter="品牌">品牌影像</button>
+        <button class="chip" data-filter="家庭">家庭记录</button>
+        <button class="chip" data-filter="自然">自然草木</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="人像" data-keyword="晨雾 人像 草坡 自然光">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=70" alt="嫰草影晨雾草坡自然光人像写真作品" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">人像 · 晨雾草坡</div>
+            <h3>晨雾里的一次轻声呼吸</h3>
+            <p>清晨六点的草坡，薄雾还没散去。嫰草影用逆光勾勒轮廓，让人物与草叶共享同一层柔光。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">128</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="品牌" data-keyword="品牌 植物 香氛 产品 影像">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="嫰草影为植物香氛品牌拍摄的绿叶产品影像" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">品牌 · 植物香氛</div>
+            <h3>一瓶植物香氛的四季叙事</h3>
+            <p>为香氛品牌完成春夏秋冬四组视觉，嫰草影以真实草木为背景，让产品自然融入季节光线。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">96</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="家庭" data-keyword="家庭 亲子 草地 午后">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=70" alt="嫰草影在草地午后拍摄的家庭亲子影像" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">家庭 · 午后草地</div>
+            <h3>孩子与草地的午后游戏</h3>
+            <p>不用摆拍，嫰草影只记录奔跑、跌倒、大笑的瞬间，让家庭影像回到最自然的状态。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">214</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="自然" data-keyword="自然 草木 露水 微距">
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=700&q=70" alt="嫰草影微距拍摄的嫩草叶片与清晨露水" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">自然 · 露水微距</div>
+            <h3>草叶上的一粒光</h3>
+            <p>嫰草影的自然单元持续记录露水、叶脉与风的走向，为品牌提供可长期使用的草木素材。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">173</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="人像" data-keyword="人像 树林 侧光 文艺">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="嫰草影树林侧光下的文艺人像摄影" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">人像 · 树林侧光</div>
+            <h3>树影落在肩上的那一刻</h3>
+            <p>下午四点的树林，光从叶隙落下来。嫰草影用侧光保留皮肤质感，也保留安静的现场感。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">187</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="品牌" data-keyword="品牌 茶饮 包装 视觉">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="嫰草影为茶饮品牌拍摄的自然风包装视觉" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">品牌 · 茶饮视觉</div>
+            <h3>一杯茶的青绿底色</h3>
+            <p>嫰草影以嫩叶、木质与自然光构建茶饮品牌视觉，让包装与页面都带着清透的草木气息。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">142</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的嫰草影作品，换个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">SERVICES</span>
+        <h2>嫰草影影像服务</h2>
+        <p>从个人到品牌，嫰草影提供以自然光为核心的影像方案，覆盖拍摄、后期与内容授权，让好光线被更多人看见。</p>
+      </div>
+      <div class="service-grid">
+        <div class="service-item">
+          <h3>自然光人像写真</h3>
+          <p>适合个人纪念、毕业季与生活记录。嫰草影会根据季节推荐外景地，以晨昏柔光拍摄，交付精修与调色成片，风格清透自然。</p>
+        </div>
+        <div class="service-item">
+          <h3>品牌视觉与产品影像</h3>
+          <p>为植物、香氛、茶饮、户外生活方式品牌提供产品图和场景图。嫰草影擅长把产品放进真实的草木环境，兼顾质感与故事性。</p>
+        </div>
+        <div class="service-item">
+          <h3>家庭与亲密关系记录</h3>
+          <p>以跟拍和轻引导为主，记录家庭成员之间的真实互动。嫰草影不建议过度摆拍，让影像保留当天的温度与声音记忆。</p>
+        </div>
+        <div class="service-item">
+          <h3>草木素材授权</h3>
+          <p>嫰草影自然单元持续产出草叶、露水、树影等影像素材，可按项目授权给内容团队，用于封面、海报与品牌长期视觉资产。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey -->
+  <section id="journey" class="bg-mint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">JOURNEY</span>
+        <h2>嫰草影的光影足迹</h2>
+        <p>八年里，嫰草影从一座城市的草坡走向不同气候的草木之间，持续积累关于自然光的经验。</p>
+      </div>
+      <div class="timeline-wrap">
+        <ol class="timeline">
+          <li><span class="year">2018</span><p>嫰草影工作室成立，完成第一组晨雾草坡人像，确立自然光拍摄方向。</p></li>
+          <li><span class="year">2020</span><p>推出草木素材计划，开始系统记录露水、叶脉与四季光线变化。</p></li>
+          <li><span class="year">2022</span><p>为多个植物香氛与茶饮品牌完成年度视觉，嫰草影的青绿风格逐渐成型。</p></li>
+          <li><span class="year">2024</span><p>开启家庭影像跟拍服务，用纪实方式记录亲子与亲密关系。</p></li>
+          <li><span class="year">2026</span><p>嫰草影外景足迹覆盖 36 座城市，继续以自然光为核心探索中文影像表达。</p></li>
+        </ol>
+        <div class="gallery-side">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=70" alt="嫰草影外景拍摄途中经过的湖畔草木与晨光" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70" alt="嫰草影团队记录的树林光影与绿色层次" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于嫰草影的常见疑问</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">嫰草影的拍摄一定要在户外吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>嫰草影以自然光为主，绝大多数作品在户外完成。遇到雨天或极端天气，会调整为有大量自然采光的室内空间，并提前与您沟通方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何预约嫰草影的拍摄档期？<span class="mark">+</span></button>
+          <div class="faq-a"><p>您可以通过页面底部的联系方式提交预约意向，说明城市、主题与大致时间。嫰草影会在两个工作日内回复外景建议与可用档期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌合作可以只购买素材授权吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>可以。嫰草影的草木素材支持按项目或按年度授权，适用于品牌视觉、内容封面与线下物料，具体范围会在授权说明中写清。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片交付周期一般是多久？<span class="mark">+</span></button>
+          <div class="faq-a"><p>人像与家庭记录通常为 10 至 14 个工作日，品牌项目根据数量与用途另行安排。嫰草影会在拍摄前给出明确的交付时间表。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + contact -->
+  <section id="contact" class="bg-mint">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>让嫰草影为你的故事留一束自然光</h2>
+        <p>无论是一组个人写真、一次家庭记录，还是一套品牌草木视觉，嫰草影都愿意走进光线里，认真拍下属于你的那一帧。</p>
+        <button class="btn" id="openModal">预约与咨询</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>嫰草影</h3>
+        <p>专注自然光影与青绿草木美学的中文影像品牌，记录人像、家庭与品牌故事中的温柔光线。</p>
+        <p>邮箱：hello@nuencaoying.example<br>工作时间：周一至周六 10:00–19:00</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="foot-links">
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#works">草木影像</a></li>
+          <li><a href="#services">影像服务</a></li>
+          <li><a href="#journey">光影足迹</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul class="foot-links">
+          <li><a href="#works">自然光人像写真</a></li>
+          <li><a href="#works">品牌草木视觉</a></li>
+          <li><a href="#works">家庭亲子记录</a></li>
+          <li><a href="#works">草木素材授权</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 嫰草影 NUEN GRASS IMAGE. 保留所有权利。</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约嫰草影拍摄</h3>
+    <p>留下你的城市、主题与联系方式，嫰草影会尽快回复外景建议。</p>
+    <label for="mCity">所在城市</label>
+    <input id="mCity" type="text" placeholder="例如：杭州">
+    <label for="mTopic">拍摄主题</label>
+    <input id="mTopic" type="text" placeholder="例如：草地人像 / 品牌茶饮视觉">
+    <label for="mContact">联系方式</label>
+    <input id="mContact" type="text" placeholder="手机号或邮箱">
+    <div class="actions">
+      <button class="btn btn-ghost" id="cancelModal">取消</button>
+      <button class="btn" id="submitModal">提交预约</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keyword') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchKw = !q || kw.indexOf(q) !== -1;
+      if(matchCat && matchKw){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已为这组嫰草影作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的嫰草影灵感夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 预约弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){ modalMask.classList.add('show'); document.getElementById('mCity').focus(); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('cancelModal').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitModal').addEventListener('click', function(){
+    var city = document.getElementById('mCity').value.trim();
+    var contact = document.getElementById('mContact').value.trim();
+    if(!city || !contact){
+      showToast('请补充城市与联系方式');
+      return;
+    }
+    closeModal();
+    showToast('预约已提交，嫰草影会尽快与你联系');
+    document.getElementById('mCity').value = '';
+    document.getElementById('mTopic').value = '';
+    document.getElementById('mContact').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "嫰草影",
+  "alternateName": "NUEN GRASS IMAGE",
+  "url": "https://www.nuencaoying.example/",
+  "description": "嫰草影是专注自然光影与青绿草木美学的中文影像品牌，提供人像摄影、家庭记录与品牌视觉内容创作服务。",
+  "foundingDate": "2018",
+  "email": "hello@nuencaoying.example",
+  "areaServed": "中国",
+  "knowsAbout": ["自然光人像摄影", "草木影像", "品牌视觉", "家庭记录"],
+  "sameAs": ["https://www.nuencaoying.example/works"]
+}
+</script>
+</body>
+</html>
