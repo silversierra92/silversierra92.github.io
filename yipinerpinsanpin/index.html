@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一品二品三品免费有限公司_一品二品三品免费服务_一品二品三品品牌官网</title>
+<meta name="description" content="一品二品三品免费有限公司官方网站，专注一品、二品、三品分级免费服务体系，提供免费体验、品牌优选与会员权益，品质透明、服务可信。">
+<meta name="keywords" content="一品二品三品免费有限公司,一品二品三品免费服务,一品二品三品品牌">
+<meta name="author" content="一品二品三品免费有限公司">
+<meta name="theme-color" content="#1f4e79">
+<link rel="canonical" href="https://www.yipinerpinsanpin.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "一品二品三品免费有限公司",
+  "alternateName": "一品二品三品免费",
+  "url": "https://www.yipinerpinsanpin.com/",
+  "description": "一品二品三品免费有限公司，专注一品、二品、三品分级免费服务与品牌优选体系。",
+  "foundingDate": "2016-05-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "浙江省",
+    "addressLocality": "杭州市",
+    "streetAddress": "滨江区江南大道 588 号品牌服务园 3 号楼"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-880-1234",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fbf;
+  --brand-3:#e8f1f9;
+  --accent:#c98a2b;
+  --ink:#17212b;
+  --ink-2:#41505f;
+  --line:#d8e0e8;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(23,33,43,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;color:var(--ink)}
+h1{font-size:clamp(1.5rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0 0 .6rem}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin:0 0 .4rem}
+p{margin:0 0 .9rem;color:var(--ink-2)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-3);text-decoration:none}
+
+/* header */
+.header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--brand);font-size:clamp(1rem,2.4vw,1.2rem);letter-spacing:.02em}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;flex:none}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{color:var(--ink-2);font-size:.94rem;padding:.45rem .7rem;border-radius:8px;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-3);color:var(--brand);text-decoration:none;outline:none}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.nav-toggle{display:none;background:var(--brand-3);border:0;border-radius:9px;color:var(--brand);font-size:1.3rem;width:42px;height:40px;cursor:pointer}
+.search-mini{display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;padding:.25rem .25rem .25rem .8rem;background:#fff}
+.search-mini input{border:0;outline:0;font-size:.9rem;width:130px;background:transparent;color:var(--ink)}
+.search-mini button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer}
+.search-mini button:hover{background:var(--brand-2)}
+
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 6vw 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .5rem;border-bottom:1px solid var(--line)}
+  .search-mini input{width:88px}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 82% -10%,rgba(47,127,191,.18),transparent 60%),
+    linear-gradient(150deg,#0f3355 0%,#1f4e79 46%,#2f7fbf 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.8rem,6vw,4.5rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-160px;width:460px;height:460px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin:0 0 1rem}
+.hero .lead{color:#dce9f5;font-size:clamp(.98rem,1.6vw,1.1rem);max-width:52ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eef6fc;border-radius:999px;padding:.32rem .9rem;font-size:.85rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero .btn-primary{background:#fff;color:var(--brand)}
+.hero .btn-primary:hover{background:#e8f1f9;color:var(--brand)}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-panel{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:1.4rem;backdrop-filter:blur(6px)}
+.hero-panel h3{color:#fff;font-size:1.05rem}
+.hero-levels{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.hero-levels li{display:flex;gap:.8rem;align-items:flex-start;background:rgba(255,255,255,.1);border-radius:12px;padding:.7rem .85rem}
+.lv-badge{flex:none;width:38px;height:38px;border-radius:10px;background:#fff;color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.hero-levels b{color:#fff;display:block;font-size:.95rem}
+.hero-levels small{color:#cfe2f2;font-size:.82rem;line-height:1.5;display:block}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.25rem,3vw,1.7rem);color:#fff}
+.stat span{color:#cfe2f2;font-size:.82rem}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 6px rgba(23,33,43,.04);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2e6}
+.card .tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-2);background:var(--brand-3);border-radius:999px;padding:.14rem .7rem;margin-bottom:.7rem;align-self:flex-start}
+.card p{font-size:.94rem;margin-bottom:.6rem}
+.card .meta{font-size:.82rem;color:#7a8b9c;margin-top:auto}
+.card-img{width:100%;height:170px;object-fit:cover;border-radius:10px;margin-bottom:1rem;background:#dde7f0}
+
+.price-list{list-style:none;margin:.4rem 0 1rem;padding:0;font-size:.93rem;color:var(--ink-2)}
+.price-list li{padding:.3rem 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:.6rem}
+.price-list li:last-child{border-bottom:0}
+.price-list b{color:var(--brand)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:#7a8b9c;text-align:center;margin-bottom:1rem}
+
+/* timeline / news */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.news-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:10px;padding:1.1rem 1.3rem;transition:.25s}
+.news-item:hover{box-shadow:var(--shadow);border-left-color:var(--accent)}
+.news-item time{font-size:.8rem;color:#7a8b9c;letter-spacing:.02em}
+.news-item h3{margin:.25rem 0 .35rem;font-size:1.05rem}
+.news-item p{font-size:.92rem;margin:0}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:var(--brand-3)}
+.faq-q .ic{color:var(--brand-2);font-weight:800;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding:.2rem 0 1rem;font-size:.94rem;margin:0}
+
+/* about block */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+@media (max-width:880px){.about-grid{grid-template-columns:1fr}}
+.about-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{width:100%;height:340px;object-fit:cover}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{content:"✓";color:#fff;background:var(--brand-2);width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;flex:none;margin-top:.28rem}
+
+/* actions */
+.engage{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.pill-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.42rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.pill-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.pill-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.pill-btn.on-fav{background:#c98a2b;border-color:#c98a2b;color:#fff}
+
+/* subscribe */
+.subscribe{background:linear-gradient(140deg,#133a5f,#1f4e79 55%,#2f7fbf);color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,3rem)}
+.subscribe h2{color:#fff}
+.subscribe p{color:#dce9f5}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.1rem}
+.sub-form input{flex:1 1 240px;min-width:0;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;border-radius:10px;padding:.75rem 1rem;font-size:.95rem;outline:none}
+.sub-form input::placeholder{color:#cfe2f2}
+.sub-form input:focus{border-color:#fff;background:rgba(255,255,255,.2)}
+.sub-form button{border:0;background:#fff;color:var(--brand);border-radius:10px;padding:.75rem 1.5rem;font-weight:700;cursor:pointer}
+.sub-form button:hover{background:#e8f1f9}
+.form-msg{font-size:.88rem;color:#ffe6b5;margin-top:.7rem;min-height:1.2em}
+
+/* footer */
+.footer{background:#0e273c;color:#b9cbdb;padding:3rem 0 1.4rem;margin-top:2rem}
+.footer a{color:#b9cbdb}
+.footer a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+@media (max-width:880px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.footer-grid{grid-template-columns:1fr}}
+.footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+.footer .brandline{color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.7rem}
+.footer p{color:#9fb4c6;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8fa6b9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#17212b;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);
+  color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(14,39,60,.55);display:none;align-items:center;justify-content:center;padding:5vw;z-index:300;
+}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 20px 50px rgba(0,0,0,.25);position:relative}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{font-size:.94rem}
+.modal-close{position:absolute;top:.7rem;right:.9rem;border:0;background:var(--brand-3);color:var(--brand);width:34px;height:34px;border-radius:50%;font-size:1rem;cursor:pointer}
+.modal-close:hover{background:#d3e5f4}
+.modal-box label{display:block;font-size:.86rem;color:var(--ink-2);margin:.8rem 0 .3rem;font-weight:600}
+.modal-box input,.modal-box textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:.6rem .8rem;font-size:.92rem;font-family:inherit;outline:none;color:var(--ink)}
+.modal-box input:focus,.modal-box textarea:focus{border-color:var(--brand-2)}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="一品二品三品免费有限公司 首页">
+        <span class="logo-mark">一二三</span>
+        <span>一品二品三品免费有限公司</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#service">分级服务</a></li>
+        <li><a href="#plans">服务方案</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-mini">
+          <input type="search" id="searchInput" placeholder="搜索服务" aria-label="站内搜索服务方案">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">一 品 · 二 品 · 三 品  分 级 免 费 服 务</span>
+          <h1 id="heroTitle">一品二品三品免费有限公司：把“免费”做成可衡量的分级服务</h1>
+          <p class="lead">一品二品三品免费有限公司以“分级免费”为品牌内核，把服务拆成一品基础免费、二品进阶免费、三品专属免费三层，让用户体验、品牌优选与长期会员权益在同一条透明链路里完成。我们相信，免费不是减配，而是让价值先被看见。</p>
+          <div class="hero-tags">
+            <span>一品基础体验</span>
+            <span>二品进阶优选</span>
+            <span>三品专属顾问</span>
+            <span>透明分级 · 可查可验</span>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#plans">查看三级免费方案</a>
+            <a class="btn btn-ghost" href="#service">了解分级逻辑</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="三级免费体系速览">
+          <h3>三级免费体系速览</h3>
+          <ul class="hero-levels">
+            <li>
+              <span class="lv-badge">一品</span>
+              <span><b>基础免费体验</b><small>核心功能零门槛开放，适合初次接触一品二品三品免费服务的用户。</small></span>
+            </li>
+            <li>
+              <span class="lv-badge">二品</span>
+              <span><b>进阶免费优选</b><small>叠加优先响应与品牌优选清单，覆盖更多日常使用场景。</small></span>
+            </li>
+            <li>
+              <span class="lv-badge">三品</span>
+              <span><b>专属免费顾问</b><small>一对一需求梳理与年度权益盘点，面向深度用户与合作伙伴。</small></span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+      <div class="stats" aria-label="品牌数据概览">
+        <div class="stat"><b>2016</b><span>品牌创立年份</span></div>
+        <div class="stat"><b>3 级</b><span>免费服务体系</span></div>
+        <div class="stat"><b>28 城</b><span>服务覆盖城市</span></div>
+        <div class="stat"><b>96.4%</b><span>年度服务满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE / 分级服务 -->
+  <section class="section" id="service" aria-labelledby="serviceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">分级服务</span>
+        <h2 id="serviceTitle">一品、二品、三品：三级免费服务的清晰边界</h2>
+        <p>一品二品三品免费有限公司把“免费”拆成可比较的三层结构：每一层都写清楚包含什么、不包含什么、适合谁。用户不必在复杂条款里做阅读理解，只需对照自身需求，选择对应等级即可开始体验。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">一品 · 基础层</span>
+          <h3>零门槛的免费起点</h3>
+          <p>一品服务面向所有首次接触品牌的用户，包含基础咨询、标准资料包与常规活动参与资格。核心功能不设隐藏条件，注册即可使用，适合先感受一品二品三品免费服务的整体节奏。</p>
+          <p>我们为一级用户提供清晰的使用指引和常见问题说明，让第一次体验不依赖人工催促，减少等待与误解。</p>
+          <p class="meta">适用人群：初次体验者 · 轻度使用者</p>
+        </article>
+        <article class="card">
+          <span class="tag">二品 · 进阶层</span>
+          <h3>更完整的免费优选</h3>
+          <p>二品服务在一品基础上增加优先响应通道、品牌优选清单与季度主题权益。用户可获得更细的服务说明与场景化建议，适合已经形成固定使用习惯、希望提升效率的人群。</p>
+          <p>二品层同样保持免费，但需要完成简单实名认证，以确保优先通道资源被真正需要的用户使用，维护整体服务秩序。</p>
+          <p class="meta">适用人群：稳定使用者 · 效率型用户</p>
+        </article>
+        <article class="card">
+          <span class="tag">三品 · 专属层</span>
+          <h3>一对一免费顾问支持</h3>
+          <p>三品服务面向深度用户与长期合作伙伴，提供专属顾问、年度权益盘点与定制化方案建议。免费专属权益按年度开放名额，需通过需求评估后进入，确保服务深度与响应质量。</p>
+          <p>三品不是“更贵的免费”，而是更聚焦的免费：把有限的服务资源，配置到最需要陪伴和梳理的场景里。</p>
+          <p class="meta">适用人群：深度用户 · 合作机构</p>
+        </article>
+      </div>
+      <div class="engage">
+        <button class="pill-btn" data-like aria-pressed="false">👍 喜欢这套分级逻辑 <span class="like-num">326</span></button>
+        <button class="pill-btn" data-fav aria-pressed="false">☆ 收藏本页</button>
+        <button class="pill-btn" data-copy>🔗 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS / 方案 + 筛选 -->
+  <section class="section" id="plans" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">服务方案</span>
+        <h2 id="plansTitle">按场景选择你的免费方案</h2>
+        <p>不同场景对“免费”的期待并不相同。一品二品三品免费有限公司将方案按使用场景归类，点击下方标签即可筛选。所有方案均标注所属等级，方便你判断它在三级体系中的位置。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="服务方案筛选">
+        <button class="chip active" data-filter="all">全部方案</button>
+        <button class="chip" data-filter="一品">一品 · 基础</button>
+        <button class="chip" data-filter="二品">二品 · 进阶</button>
+        <button class="chip" data-filter="三品">三品 · 专属</button>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有匹配的方案，试试切换到“全部方案”。</p>
+      <div class="grid-3" id="planGrid">
+        <article class="card" data-level="一品">
+          <span class="tag">一品 · 基础</span>
+          <h3>新用户首月免费体验包</h3>
+          <p>开放核心功能入口与标准资料库，包含新手引导清单与每月一期主题说明，帮助新用户在最短时间内理解一级服务能做什么。</p>
+          <ul class="price-list">
+            <li><span>费用</span><b>0 元</b></li>
+            <li><span>周期</span><b>30 天</b></li>
+            <li><span>实名要求</span><b>无需</b></li>
+          </ul>
+          <p class="meta">适合：第一次了解一品二品三品免费有限公司的用户</p>
+        </article>
+        <article class="card" data-level="一品">
+          <span class="tag">一品 · 基础</span>
+          <h3>家庭共享基础版</h3>
+          <p>一个账户覆盖家庭内多位成员的基础使用额度，主要开放常规咨询与公共活动报名，是体验分级服务协作感的低门槛方式。</p>
+          <ul class="price-list">
+            <li><span>费用</span><b>0 元</b></li>
+            <li><span>成员数</span><b>最多 3 人</b></li>
+            <li><span>实名要求</span><b>主账户需认证</b></li>
+          </ul>
+          <p class="meta">适合：家庭日常使用与共享场景</p>
+        </article>
+        <article class="card" data-level="二品">
+          <span class="tag">二品 · 进阶</span>
+          <h3>进阶优选季度包</h3>
+          <p>在一品基础上增加优先响应与品牌优选清单，每季度提供一次场景化使用建议，让进阶用户把免费资源用得更集中。</p>
+          <ul class="price-list">
+            <li><span>费用</span><b>0 元</b></li>
+            <li><span>周期</span><b>每季度</b></li>
+            <li><span>响应</span><b>优先通道</b></li>
+          </ul>
+          <p class="meta">适合：使用频率稳定、追求效率的用户</p>
+        </article>
+        <article class="card" data-level="二品">
+          <span class="tag">二品 · 进阶</span>
+          <h3>职场成长免费支持计划</h3>
+          <p>针对职场人群提供标准资料包与阶段性答疑，覆盖资料整理、流程梳理等常见需求，属于二品进阶层的长期免费支持项目。</p>
+          <ul class="price-list">
+            <li><span>费用</span><b>0 元</b></li>
+            <li><span>形式</span><b>资料 + 答疑</b></li>
+            <li><span>名额</span><b>每月开放</b></li>
+          </ul>
+          <p class="meta">适合：处于职业上升期的用户</p>
+        </article>
+        <article class="card" data-level="三品">
+          <span class="tag">三品 · 专属</span>
+          <h3>一对一需求梳理顾问</h3>
+          <p>由专属顾问完成需求访谈，输出一份结构化梳理建议，帮助深度用户明确优先级。免费但有名额限制，需通过简单评估。</p>
+          <ul class="price-list">
+            <li><span>费用</span><b>0 元</b></li>
+            <li><span>形式</span><b>1 对 1</b></li>
+            <li><span>名额</span><b>年度开放</b></li>
+          </ul>
+          <p class="meta">适合：需求复杂、希望被系统梳理的用户</p>
+        </article>
+        <article class="card" data-level="三品">
+          <span class="tag">三品 · 专属</span>
+          <h3>合作机构年度权益盘点</h3>
+          <p>面向合作机构的三品免费权益，每年一次全面盘点，帮助对方看清已用资源与可拓展方向，是一品二品三品免费服务在组织场景中的延伸。</p>
+          <ul class="price-list">
+            <li><span>费用</span><b>0 元</b></li>
+            <li><span>频次</span><b>每年 1 次</b></li>
+            <li><span>对象</span><b>合作机构</b></li>
+          </ul>
+          <p class="meta">适合：长期合作的组织与团队</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / 品牌动态 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌动态</span>
+        <h2 id="newsTitle">一品二品三品免费有限公司近期动态</h2>
+        <p>从服务升级到用户反馈，我们把与分级免费相关的变化如实记录。以下内容按时间整理，帮助你了解品牌当下正在推进的事情。</p>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>三品专属顾问年度名额开放登记</h3>
+          <p>本年度三品专属顾问免费名额已开放登记，重点面向需求结构复杂、希望获得系统梳理的长期用户。登记后由顾问团队统一评估并安排沟通时间，避免集中等待。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>二品进阶优选清单完成秋季更新</h3>
+          <p>二品进阶层的品牌优选清单完成秋季更新，新增多个日常使用场景的说明条目，并对原有条目补充了适用条件与注意事项，方便用户快速判断是否匹配自身需求。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>一品基础体验页改版上线</h3>
+          <p>一品免费体验页完成改版，把“能做什么、不能做什么、下一步怎么做”三段信息前置，减少新用户的理解成本。改版后首周页面完成率提升明显。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>客服响应时长季度回顾</h3>
+          <p>第三季度分级服务平均首次响应时长较上季度缩短，二品优先通道效果稳定。我们也同步整理了高频问题，纳入常见问题页面持续更新。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-09-19">2026 年 9 月 19 日</time>
+          <h3>品牌开放日：走进分级服务后台</h3>
+          <p>本期品牌开放日邀请用户代表了解分级服务的资源分配逻辑，现场演示一品、二品、三品三层如何衔接，并收集了关于流程透明度的改进建议。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" style="background:#fff;border-top:1px solid var(--line)" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div class="about-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1100&q=80" alt="一品二品三品免费有限公司服务团队在会议中梳理三级免费服务体系" loading="lazy" width="1100" height="700">
+      </div>
+      <div>
+        <span class="eyebrow">关于我们</span>
+        <h2 id="aboutTitle">一家把分级免费讲清楚的服务公司</h2>
+        <p>一品二品三品免费有限公司成立于 2016 年，总部位于杭州，围绕“分级免费”建立了一套可解释、可验证的服务方法。我们不追求把免费说得多动听，而是让每一条权益都能对应到具体动作、具体时限和具体负责人。</p>
+        <p>过去几年，品牌把服务覆盖扩展到 28 个城市，形成以线上响应为主、线下活动为辅的服务网络。一品、二品、三品三层之间不是简单叠加，而是根据用户所处阶段重新分配注意力资源。</p>
+        <ul class="checklist">
+          <li>分级标准公开：三级服务的内容与边界在页面同步展示</li>
+          <li>响应机制明确：不同等级对应不同响应通道，减少等待</li>
+          <li>反馈闭环可查：用户意见进入统一台账，按月回顾</li>
+          <li>合作流程规范：三品合作权益需评估后进入，避免资源错配</li>
+        </ul>
+        <div class="engage">
+          <button class="pill-btn" data-modal="author">查看品牌负责人</button>
+          <button class="pill-btn" data-modal="submit">投稿 / 合作入口</button>
+          <button class="pill-btn" data-like aria-pressed="false">👍 认可这套做法 <span class="like-num">518</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于一品二品三品免费服务的常见疑问</h2>
+        <p>以下问题来自用户咨询与客服记录的高频条目，我们保留原始提问语气，并给出尽量具体的回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>“免费”会不会只是短期引流，之后强制收费？</span><span class="ic">+</span></button>
+          <div class="faq-a"><p>一品与二品层级的免费权益长期有效，页面标注的免费范围不会在体验中途变更。三品专属层因涉及顾问资源，按年度名额开放，但同样不收取费用。任何可能产生费用的项目都会在进入前单独说明，并由用户主动确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>一品、二品、三品之间是什么关系，可以同时拥有吗？</span><span class="ic">+</span></button>
+          <div class="faq-a"><p>三级是递进关系而非并列关系。用户通常从一品开始，随着使用频率和需求复杂度提升，再进入二品或三品。同一账户只会保留一个当前等级，升级后原等级权益自动并入新等级，不会重复计算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>二品需要实名认证，信息安全如何保障？</span><span class="ic">+</span></button>
+          <div class="faq-a"><p>实名信息仅用于优先通道资源分配与身份核验，不用于对外展示或二次营销。相关数据按最小必要原则采集，访问权限限定在服务审核岗位，并保留操作日志供内部审计。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>三品专属顾问名额有限，评估标准是什么？</span><span class="ic">+</span></button>
+          <div class="faq-a"><p>评估主要看三点：需求是否清晰、是否已尝试过一品或二品服务、是否具备持续沟通条件。我们希望把有限的顾问时间用在真正需要系统梳理的用户身上，因此会优先安排已有明确问题的申请者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>合作机构如何申请三品年度权益盘点？</span><span class="ic">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的合作入口提交机构基本信息与当前使用情况，品牌团队会在五个工作日内完成初步沟通。通过初评的机构将进入年度盘点排期，盘点结果以书面摘要形式反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>对服务不满意，可以通过什么渠道反馈？</span><span class="ic">+</span></button>
+          <div class="faq-a"><p>可在联系板块提交反馈，也可在任意服务页面使用反馈入口。所有反馈进入统一台账，按等级分类跟进；涉及二品、三品服务的反馈会在两个工作日内由对应通道负责人回访。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / SUBSCRIBE -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <span class="eyebrow" style="color:#ffe6b5">保持联系</span>
+        <h2 id="contactTitle">订阅分级服务动态，第一时间获取名额信息</h2>
+        <p>填写你的邮箱，我们会在三品专属顾问名额开放、二品优选清单更新时发送提醒。信息仅用于服务通知，可随时退订。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅动态</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status"></p>
+        <p style="font-size:.88rem;margin-top:1rem">服务热线：400-880-1234　｜　办公地址：浙江省杭州市滨江区江南大道 588 号品牌服务园 3 号楼　｜　工作时间：周一至周五 9:00–18:00</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brandline">一品二品三品免费有限公司</div>
+        <p>以分级免费为核心的服务品牌，专注一品、二品、三品三层服务体系建设，让免费权益清晰、可查、可延续。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#service">分级服务</a></li>
+          <li><a href="#plans">服务方案</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务等级</h3>
+        <ul>
+          <li><a href="#plans">一品 · 基础免费</a></li>
+          <li><a href="#plans">二品 · 进阶免费</a></li>
+          <li><a href="#plans">三品 · 专属免费</a></li>
+          <li><a href="#about">品牌介绍</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>热线：400-880-1234</li>
+          <li>邮箱：service@yipinerpinsanpin.com</li>
+          <li>地址：杭州市滨江区江南大道 588 号</li>
+          <li><a href="#contact">合作与投稿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一品二品三品免费有限公司 · 保留所有权利</span>
+      <span>浙 ICP 备 2026000000 号　｜　分级免费 · 透明可查</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var planCards = document.querySelectorAll('#planGrid .card');
+  var filterEmpty = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      planCards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-level') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      filterEmpty.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 搜索过滤：滚动到方案区并过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      toast('请输入要搜索的服务关键词');
+      return;
+    }
+    var hit = 0;
+    planCards.forEach(function(card){
+      var txt = card.textContent.toLowerCase();
+      var match = txt.indexOf(q.toLowerCase()) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    var allChip = document.querySelector('.chip[data-filter="all"]');
+    if(allChip) allChip.classList.add('active');
+    filterEmpty.style.display = hit === 0 ? 'block' : 'none';
+    if(hit === 0){
+      /* 没匹配就恢复全部，避免页面空白 */
+      planCards.forEach(function(card){ card.style.display = ''; });
+      filterEmpty.style.display = 'none';
+      toast('未找到相关方案，已为你展示全部方案');
+    } else {
+      toast('找到 ' + hit + ' 个相关方案');
+    }
+    document.getElementById('plans').scrollIntoView({behavior:'smooth'});
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.like-num');
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var n = parseInt(num.textContent, 10) || 0;
+      num.textContent = on ? n + 1 : Math.max(0, n - 1);
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on-fav');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏本页' : '☆ 收藏本页';
+      toast(on ? '已收藏，可在浏览器书签中查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, function(){ fallbackCopy(url); });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? (ans.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#ffd0c8';
+      return;
+    }
+    subMsg.textContent = '订阅成功，后续名额与清单更新将发送至 ' + email;
+    subMsg.style.color = '#ffe6b5';
+    subForm.reset();
+    toast('订阅成功');
+  });
+
+  /* 弹窗：作者信息 / 投稿入口 */
+  var modal = document.getElementById('modal');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var templates = {
+    author: '<h3 id="modalTitle">品牌负责人信息</h3><p>陈立衡，一品二品三品免费有限公司品牌负责人，长期负责分级服务体系的搭建与迭代，关注“免费权益如何被清晰表达”这一课题。</p><p>他主导了一品基础体验页改版与二品优选清单更新，并推动三品专属顾问名额的年度开放机制。日常工作中，他更在意服务边界是否写清楚，而不是宣传语是否响亮。</p><p style="font-size:.88rem;color:#7a8b9c">以上信息用于品牌页面展示与业务沟通。</p>',
+    submit: '<h3 id="modalTitle">投稿 / 合作入口</h3><label for="coName">称呼 / 机构名称</label><input id="coName" type="text" placeholder="请输入称呼或机构名称"><label for="coContact">联系方式</label><input id="coContact" type="text" placeholder="邮箱或电话"><label for="coMsg">合作或投稿说明</label><textarea id="coMsg" rows="3" placeholder="简要描述你的需求或内容方向"></textarea><div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap"><button class="btn btn-primary" id="coSubmit">提交</button><button class="btn btn-ghost" id="coCancel">取消</button></div>'
+  };
+  function openModal(key){
+    modalBody.innerHTML = templates[key];
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    if(key === 'submit'){
+      document.getElementById('coSubmit').addEventListener('click', function(){
+        var name = document.getElementById('coName').value.trim();
+        var contact = document.getElementById('coContact').value.trim();
+        if(!name || !contact){
+          toast('请填写称呼与联系方式');
+          return;
+        }
+        closeModal();
+        toast('提交成功，我们会在五个工作日内联系你');
+      });
+      document.getElementById('coCancel').addEventListener('click', closeModal);
+    }
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.getAttribute('data-modal')); });
+  });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
